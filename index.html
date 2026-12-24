@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,13 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>VOID 7 ESPORTS | Official Organisation</title>
-<meta name="description" content="VOID 7 Esports is an esports organisation based in Jammu and Kashmir, India. Growing esports through tournaments, competitive teams and community initiatives.">
-<meta name="keywords" content="VOID 7 Esports, Kashmir Esports, BGMI, Free Fire, Valorant, JKMS 2027">
-<meta name="author" content="VOID 7 Esports">
+
+<meta name="description" content="VNC VOID 7 Esports is an esports organisation based in Jammu and Kashmir, India.">
 <meta name="theme-color" content="#071525">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
@@ -20,10 +17,9 @@
   --bg:#071525;
   --blue:#38bdf8;
   --light:#7dd3fc;
-  --ice:#e0f7ff;
   --muted:#a5bacb;
-  --glass:rgba(120,190,230,.07);
-  --border:rgba(125,211,252,.20);
+  --glass:rgba(120,190,230,.08);
+  --border:rgba(125,211,252,.22);
 }
 
 * {
@@ -88,7 +84,7 @@ nav {
   gap:11px;
   font-size:21px;
   font-weight:900;
-  letter-spacing:2px;
+  letter-spacing:1px;
 }
 
 .brand img {
@@ -97,7 +93,11 @@ nav {
   object-fit:contain;
 }
 
-.brand span {
+.brand .vnc {
+  color:white;
+}
+
+.brand .void {
   color:var(--blue);
 }
 
@@ -108,10 +108,6 @@ nav {
   font-size:11px;
   font-weight:800;
   color:#c7dbea;
-}
-
-.nav-links a {
-  transition:.3s;
 }
 
 .nav-links a:hover {
@@ -270,11 +266,7 @@ section {
   margin:14px auto 0;
 }
 
-/* JKMS FEATURED TOURNAMENT */
-
-#tournaments {
-  padding-top:30px;
-}
+/* JKMS TOURNAMENT */
 
 .jkms-feature {
   position:relative;
@@ -294,10 +286,7 @@ section {
   inset:-10px;
   z-index:-2;
   background:
-    linear-gradient(
-      rgba(3,15,30,.50),
-      rgba(3,15,30,.75)
-    ),
+    linear-gradient(rgba(3,15,30,.48),rgba(3,15,30,.78)),
     url("jkms-winter.png");
   background-size:cover;
   background-position:center;
@@ -322,8 +311,8 @@ section {
 }
 
 @keyframes snowfall {
-  from { background-position:0 0; }
-  to { background-position:100px 500px; }
+  from {background-position:0 0;}
+  to {background-position:100px 500px;}
 }
 
 .jkms-content {
@@ -349,7 +338,6 @@ section {
   letter-spacing:-6px;
   line-height:1;
   margin:30px 0 15px;
-  text-shadow:0 0 35px rgba(56,189,248,.4);
 }
 
 .jkms-feature h2 span {
@@ -357,7 +345,6 @@ section {
 }
 
 .jkms-full-name {
-  color:white;
   font-size:clamp(15px,3vw,23px);
   font-weight:900;
   letter-spacing:3px;
@@ -384,9 +371,7 @@ section {
   padding:14px 18px;
   border:1px solid rgba(125,211,252,.3);
   background:rgba(5,20,37,.6);
-  backdrop-filter:blur(10px);
   border-radius:12px;
-  color:white;
   font-size:11px;
   font-weight:800;
 }
@@ -454,7 +439,7 @@ section {
   line-height:1.9;
 }
 
-/* GAMES */
+/* GAMES WITH REAL LOGOS */
 
 .game-grid {
   display:grid;
@@ -463,20 +448,29 @@ section {
 }
 
 .game {
-  padding:34px 22px;
+  padding:35px 22px;
   border-radius:19px;
   text-align:center;
   transition:.3s;
+  min-height:260px;
 }
 
 .game:hover {
   transform:translateY(-7px);
   border-color:var(--blue);
+  box-shadow:0 10px 35px rgba(56,189,248,.12);
 }
 
-.game .symbol {
-  font-size:40px;
-  margin-bottom:18px;
+.game-logo {
+  width:100%;
+  height:105px;
+  object-fit:contain;
+  margin-bottom:20px;
+  transition:.3s;
+}
+
+.game:hover .game-logo {
+  transform:scale(1.08);
 }
 
 .game h3 {
@@ -579,7 +573,6 @@ section {
   padding:10px 15px;
   border:1px solid var(--border);
   border-radius:9px;
-  transition:.3s;
 }
 
 .social-links a:hover {
@@ -617,7 +610,7 @@ footer strong {
   }
 
   .brand {
-    font-size:18px;
+    font-size:17px;
   }
 
   .menu {
@@ -682,6 +675,10 @@ footer strong {
   .jkms-meta div {
     width:100%;
   }
+
+  .brand {
+    font-size:15px;
+  }
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -701,9 +698,10 @@ footer strong {
 <nav class="glass">
 
   <a href="#home" class="brand">
-    <img src="void7-logo.png" alt="VOID 7 Official Logo">
-    VOID 7 <span> ESPORTS </span>
-  </a> 
+    <img src="void7-logo.png" alt="VOID 7 Logo">
+    <span class="vnc">VNC</span>
+    <span class="void">VOID 7</span>
+  </a>
 
   <button class="menu" id="menuBtn"
     aria-label="Toggle navigation"
@@ -733,7 +731,7 @@ footer strong {
     </div>
 
     <h1>
-      VOID <span>7</span><br>
+      VNC <span>VOID 7</span><br>
       ESPORTS
     </h1>
 
@@ -838,10 +836,10 @@ footer strong {
 
   <div class="about-box glass">
 
-    <h3>VOID 7 ESPORTS</h3>
+    <h3>VNC VOID 7 ESPORTS</h3>
 
     <p>
-      VOID 7 Esports is an esports organisation based in
+      VNC VOID 7 Esports is an esports organisation based in
       Jammu and Kashmir, India.
 
       Our mission is to develop and grow the esports ecosystem
@@ -915,30 +913,48 @@ footer strong {
   <div class="game-grid">
 
     <div class="game glass">
-      <div class="symbol">🎮</div>
+
+      <img src="bgmi.png"
+           class="game-logo"
+           alt="BGMI Logo">
+
       <h3>BGMI</h3>
+
       <p>
         Competitive Battlegrounds Mobile India tournaments
         and our dedicated BGMI esports roster.
       </p>
+
     </div>
 
     <div class="game glass">
-      <div class="symbol">🔥</div>
+
+      <img src="freefire.png"
+           class="game-logo"
+           alt="Free Fire Logo">
+
       <h3>FREE FIRE</h3>
+
       <p>
         Creating competitive opportunities for
         Free Fire players across the region.
       </p>
+
     </div>
 
     <div class="game glass">
-      <div class="symbol">⚡</div>
+
+      <img src="valorant.png"
+           class="game-logo"
+           alt="Valorant Logo">
+
       <h3>VALORANT</h3>
+
       <p>
         Expanding the competitive ecosystem into
         PC esports and tactical FPS tournaments.
       </p>
+
     </div>
 
   </div>
@@ -1067,7 +1083,7 @@ footer strong {
   <p>BEYOND THE GAME. BEYOND LIMITS.</p>
 
   <p>
-    © 2026 VOID 7 ESPORTS. ALL RIGHTS RESERVED.
+    © 2026 VNC VOID 7 ESPORTS. ALL RIGHTS RESERVED.
   </p>
 
 </footer>
