@@ -3,98 +3,855 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VOID 7 ESPORTS | BGMI Team</title>
 
-<!-- SEO -->
-<meta name="description" content="VOID 7 Esports is a professional BGMI esports team from Kashmir. View scrims history, player stats, MVPs and performance analytics.">
-<meta name="keywords" content="VOID 7 Esports, BGMI team, Kashmir esports, scrims stats, esports dashboard">
+<title>VOID 7 ESPORTS | Official Organisation</title>
+
+<meta name="description" content="VOID 7 Esports is an esports organisation based in Jammu and Kashmir, India. Organising tournaments, developing competitive teams and growing the regional esports ecosystem.">
+<meta name="keywords" content="VOID 7 Esports, Kashmir Esports, BGMI, Free Fire, Valorant, JKMS 2027">
 <meta name="author" content="VOID 7 Esports">
+<meta name="theme-color" content="#071525">
 <meta name="robots" content="index, follow">
 
-<!-- Structured Data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SportsTeam",
-  "name": "VOID 7 Esports",
-  "sport": "BGMI",
-  "foundingLocation": "Kashmir, India",
-  "sameAs": ["https://instagram.com/Void7_esports"]
-}
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
-/* Body & header */
-body{margin:0;font-family:'Segoe UI',Arial,sans-serif;text-align:center;background:radial-gradient(circle at top,#3a0000,#090909 70%);color:white;overflow-x:hidden;}
-header{padding:90px 20px 60px;}
-header img{width:110px;height:110px;border-radius:50%;margin-bottom:25px;box-shadow:0 0 25px rgba(255,0,0,0.6);}
-header h1{font-size:48px;letter-spacing:3px;color:#ff2b2b;margin-bottom:20px;}
-header p{font-size:17px;line-height:1.6;max-width:650px;margin:0 auto;opacity:0.9;}
+:root {
+  --bg:#071525;
+  --blue:#38bdf8;
+  --ice:#dff6ff;
+  --muted:#a5bacb;
+  --glass:rgba(120,190,230,.07);
+  --border:rgba(125,211,252,.20);
+}
 
-/* Stats buttons */
-section.stats{margin:70px 0 25px;display:flex;flex-direction:column;gap:22px;}
-section.stats a{background:linear-gradient(90deg,#ff0000,#a80000);color:white;text-decoration:none;font-weight:bold;font-size:20px;padding:22px 0;width:85%;max-width:380px;margin:0 auto;border-radius:18px;box-shadow:0 10px 30px rgba(255,0,0,0.45);position:relative;transition:all 0.25s ease;}
-section.stats a:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(255,0,0,0.65);}
-section.stats a:active{transform:scale(0.97);}
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
 
-/* Hint */
-.hint{margin-top:25px;opacity:0.8;}
-.hint span{font-size:13px;color:#ff7b7b;letter-spacing:0.5px;}
-.hint .arrow{font-size:22px;margin-top:5px;animation:bounce 1.4s infinite;}
-@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(7px);}}
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
+}
 
-/* Info sections */
-section.info{margin:80px auto 50px;max-width:600px;padding:25px;background:rgba(255,255,255,0.06);backdrop-filter:blur(10px);border-radius:20px;border:1px solid rgba(255,255,255,0.12);}
-section.info h2{color:#ff4d4d;margin-bottom:15px;}
-section.info p{margin:8px 0;}
+body {
+  font-family:'Inter',sans-serif;
+  background:
+    radial-gradient(ellipse at 15% 5%,#153e60,transparent 45%),
+    radial-gradient(ellipse at 90% 65%,#103451,transparent 40%),
+    var(--bg);
+  color:white;
+  overflow-x:hidden;
+}
 
-/* Footer */
-footer{padding:20px;font-size:13px;opacity:0.6;}
+a {
+  color:inherit;
+  text-decoration:none;
+}
 
-/* Refresh buttons */
-.refresh-btn,.refresh-btn2{position:fixed;bottom:20px;padding:16px 22px;font-size:16px;font-weight:bold;border:2px solid #ff0000;background:rgba(255,0,0,0.18);color:#ff0000;border-radius:16px;cursor:pointer;box-shadow:0 5px 15px rgba(255,0,0,0.3);transition:all 0.3s ease;}
-.refresh-btn{left:20px;}
-.refresh-btn2{right:20px;}
-.refresh-btn:hover,.refresh-btn2:hover{background:rgba(255,0,0,0.4);transform:scale(1.05);}
+.glass {
+  background:var(--glass);
+  border:1px solid var(--border);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  box-shadow:0 10px 35px rgba(0,0,0,.2);
+}
+
+/* NAVIGATION */
+
+nav {
+  position:sticky;
+  top:12px;
+  z-index:100;
+  width:92%;
+  max-width:1250px;
+  margin:12px auto;
+  padding:14px 22px;
+  border-radius:17px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:900;
+  font-size:19px;
+  letter-spacing:2px;
+}
+
+.brand img {
+  width:40px;
+  height:40px;
+  object-fit:contain;
+}
+
+.brand span {
+  color:var(--blue);
+}
+
+.nav-links {
+  display:flex;
+  gap:25px;
+  align-items:center;
+  font-size:12px;
+  font-weight:700;
+  color:#c7dbea;
+}
+
+.nav-links a {
+  transition:.3s;
+}
+
+.nav-links a:hover {
+  color:var(--blue);
+}
+
+.menu {
+  display:none;
+  background:none;
+  color:white;
+  border:none;
+  font-size:26px;
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height:690px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:100px 6%;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero::before,
+.hero::after {
+  content:"";
+  position:absolute;
+  width:300px;
+  height:300px;
+  border-radius:50%;
+  filter:blur(100px);
+  background:rgba(56,189,248,.12);
+  pointer-events:none;
+}
+
+.hero::before {
+  top:0;
+  left:-100px;
+}
+
+.hero::after {
+  bottom:-100px;
+  right:-100px;
+}
+
+.hero-content {
+  position:relative;
+  z-index:2;
+  max-width:1100px;
+}
+
+.location {
+  display:inline-block;
+  padding:11px 19px;
+  border-radius:30px;
+  color:var(--blue);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+  margin-bottom:30px;
+}
+
+.hero h1 {
+  font-size:clamp(65px,12vw,145px);
+  line-height:.95;
+  font-weight:900;
+  letter-spacing:-7px;
+}
+
+.hero h1 span {
+  color:var(--blue);
+  text-shadow:0 0 35px rgba(56,189,248,.35);
+}
+
+.hero h2 {
+  font-size:clamp(14px,2.5vw,22px);
+  letter-spacing:3px;
+  margin-top:25px;
+  font-weight:700;
+}
+
+.hero p {
+  color:var(--muted);
+  max-width:720px;
+  margin:24px auto 30px;
+  font-size:14px;
+  line-height:1.9;
+}
+
+.buttons {
+  display:flex;
+  justify-content:center;
+  gap:13px;
+  flex-wrap:wrap;
+}
+
+.btn {
+  display:inline-block;
+  padding:15px 23px;
+  border-radius:11px;
+  font-size:12px;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary {
+  background:linear-gradient(120deg,#7dd3fc,#38bdf8);
+  color:#071525;
+  box-shadow:0 0 25px rgba(56,189,248,.2);
+}
+
+.secondary {
+  border:1px solid var(--border);
+  color:white;
+}
+
+.btn:hover {
+  transform:translateY(-4px);
+  box-shadow:0 0 25px rgba(56,189,248,.3);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  max-width:1200px;
+  width:90%;
+  margin:auto;
+  padding:75px 0;
+}
+
+.heading {
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.heading small {
+  color:var(--blue);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:3px;
+}
+
+.heading h2 {
+  font-size:clamp(28px,5vw,42px);
+  font-weight:900;
+  margin-top:13px;
+}
+
+.heading p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.8;
+  margin:15px auto 0;
+  max-width:650px;
+}
+
+/* ABOUT */
+
+.about-box {
+  padding:40px 30px;
+  border-radius:22px;
+  text-align:center;
+}
+
+.about-box h3 {
+  font-size:24px;
+  margin-bottom:18px;
+}
+
+.about-box p {
+  color:var(--muted);
+  font-size:14px;
+  line-height:2;
+  max-width:850px;
+  margin:auto;
+}
+
+/* GAMES */
+
+.game-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.game {
+  padding:32px 22px;
+  border-radius:19px;
+  text-align:center;
+  transition:.3s;
+}
+
+.game:hover {
+  transform:translateY(-7px);
+  border-color:var(--blue);
+  box-shadow:0 10px 35px rgba(56,189,248,.12);
+}
+
+.game .symbol {
+  font-size:38px;
+  margin-bottom:18px;
+}
+
+.game h3 {
+  font-size:19px;
+  margin-bottom:12px;
+}
+
+.game p {
+  font-size:12px;
+  color:var(--muted);
+  line-height:1.9;
+}
+
+/* FEATURED TOURNAMENT */
+
+.jkms-feature {
+  position:relative;
+  overflow:hidden;
+  padding:65px 25px;
+  border-radius:28px;
+  text-align:center;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(56,189,248,.22),transparent 60%),
+    linear-gradient(135deg,rgba(56,189,248,.09),rgba(10,30,50,.8));
+  border:1px solid rgba(125,211,252,.35);
+  box-shadow:0 15px 55px rgba(56,189,248,.12);
+}
+
+.jkms-feature::before {
+  content:"";
+  position:absolute;
+  width:350px;
+  height:350px;
+  border-radius:50%;
+  background:rgba(56,189,248,.12);
+  filter:blur(90px);
+  top:-180px;
+  left:50%;
+  transform:translateX(-50%);
+  pointer-events:none;
+}
+
+.jkms-content {
+  position:relative;
+  z-index:2;
+}
+
+.jkms-label {
+  display:inline-block;
+  padding:10px 19px;
+  border-radius:30px;
+  border:1px solid rgba(125,211,252,.4);
+  background:rgba(56,189,248,.12);
+  color:#7dd3fc;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.jkms-feature h2 {
+  font-size:clamp(55px,11vw,110px);
+  font-weight:900;
+  letter-spacing:-5px;
+  line-height:1;
+  margin:30px 0 15px;
+  color:white;
+  text-shadow:0 0 35px rgba(56,189,248,.35);
+}
+
+.jkms-feature h2 span {
+  color:#38bdf8;
+}
+
+.jkms-full-name {
+  color:#dff6ff;
+  font-size:clamp(14px,2.5vw,22px);
+  font-weight:800;
+  letter-spacing:2px;
+  line-height:1.6;
+}
+
+.jkms-description {
+  max-width:650px;
+  margin:22px auto 30px;
+  color:#a5bacb;
+  font-size:14px;
+  line-height:1.9;
+}
+
+.jkms-meta {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  margin:30px 0;
+}
+
+.jkms-meta div {
+  padding:13px 19px;
+  border:1px solid rgba(125,211,252,.2);
+  background:rgba(255,255,255,.04);
+  border-radius:12px;
+  color:#dff6ff;
+  font-size:12px;
+  font-weight:700;
+}
+
+.jkms-actions {
+  display:flex;
+  justify-content:center;
+  gap:13px;
+  flex-wrap:wrap;
+}
+
+/* ROSTER */
+
+.roster {
+  padding:40px 25px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.roster h3 {
+  font-size:25px;
+  margin-bottom:15px;
+}
+
+.roster p {
+  font-size:13px;
+  color:var(--muted);
+  line-height:1.9;
+  margin-bottom:25px;
+}
+
+/* CONTACT */
+
+.contact-box {
+  padding:40px 25px;
+  border-radius:22px;
+  text-align:center;
+}
+
+.contact-box h3 {
+  font-size:25px;
+  margin-bottom:15px;
+}
+
+.contact-box p {
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:25px;
+  line-height:1.8;
+}
+
+/* FOOTER */
+
+footer {
+  border-top:1px solid var(--border);
+  text-align:center;
+  padding:40px 20px;
+  color:var(--muted);
+  font-size:11px;
+  line-height:2.2;
+}
+
+footer strong {
+  color:var(--blue);
+  font-size:14px;
+}
+
+/* MOBILE */
+
+@media(max-width:750px) {
+
+  nav {
+    padding:12px 16px;
+  }
+
+  .menu {
+    display:block;
+  }
+
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:65px;
+    left:0;
+    width:100%;
+    padding:25px;
+    background:rgba(7,21,37,.97);
+    border:1px solid var(--border);
+    border-radius:15px;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:23px;
+  }
+
+  .nav-links.active {
+    display:flex;
+  }
+
+  .hero {
+    min-height:610px;
+    padding:80px 5%;
+  }
+
+  .hero h1 {
+    letter-spacing:-3px;
+  }
+
+  .game-grid {
+    grid-template-columns:1fr;
+  }
+
+  .jkms-feature {
+    padding:50px 17px;
+  }
+
+  .jkms-feature h2 {
+    letter-spacing:-2px;
+  }
+
+  section {
+    padding:55px 0;
+  }
+}
 </style>
 </head>
+
 <body>
 
-<header>
-  <img src="logo.png" alt="VOID 7 ESPORTS Logo">
-  <h1>VOID 7 ESPORTS</h1>
-  <p>Elite BGMI Esports Organisation from Kashmir.<br>Built on discipline, data, and domination.</p>
+<!-- NAVIGATION -->
+
+<nav class="glass">
+
+  <a href="#home" class="brand">
+    <img src="logo.png" alt="VOID 7 Logo">
+    VOID <span>7</span>
+  </a>
+
+  <button class="menu" id="menuBtn" aria-label="Toggle menu">
+    ☰
+  </button>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT US</a>
+    <a href="#games">GAMES</a>
+    <a href="#tournaments">TOURNAMENTS</a>
+    <a href="#roster">OUR ROSTER</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="location glass">
+      JAMMU & KASHMIR, INDIA
+    </div>
+
+    <h1>
+      VOID <span>7</span><br>
+      ESPORTS
+    </h1>
+
+    <h2>BEYOND THE GAME. BEYOND LIMITS.</h2>
+
+    <p>
+      An esports organisation based in Jammu and Kashmir, India.
+      We are committed to growing the esports ecosystem in our
+      region through competitive tournaments, talented players
+      and community-driven initiatives.
+    </p>
+
+    <div class="buttons">
+      <a href="#about" class="btn primary">
+        DISCOVER VOID 7 ↗
+      </a>
+
+      <a href="#tournaments" class="btn secondary glass">
+        FEATURED TOURNAMENT
+      </a>
+    </div>
+
+  </div>
+
 </header>
 
-<section class="stats">
-  <a href="players.html">PLAYER CARD</a>
-  <a href="scrim-history.html">SCRIM HISTORY</a>
-  <a href="performance.html">PERFORMANCE GRAPH</a>
-  <a href="dashboard.html">PRO DASHBOARD</a>
+<!-- ABOUT -->
+
+<section id="about">
+
+  <div class="heading">
+    <small>ABOUT THE ORGANISATION</small>
+    <h2>WHO WE ARE</h2>
+    <p>
+      Representing ambition. Building opportunities.
+      Growing esports in Jammu and Kashmir.
+    </p>
+  </div>
+
+  <div class="about-box glass">
+
+    <h3>VOID 7 ESPORTS</h3>
+
+    <p>
+      VOID 7 Esports is an esports organisation based in
+      Jammu and Kashmir, India.
+
+      Our mission is to develop and grow the esports ecosystem
+      in Jammu and Kashmir by providing platforms for local
+      gamers, organising competitive tournaments, developing
+      esports talent and building a strong gaming community.
+
+      We aim to connect regional talent with national and
+      international competitive opportunities.
+    </p>
+
+  </div>
+
 </section>
 
-<div class="hint">
-  <span>Choose your battleground ⚔️</span>
-  <div class="arrow">⬇</div>
-</div>
+<!-- ESPORTS TITLES -->
 
-<section class="info">
-  <h2>Team Highlights</h2>
-  <p>✔ Monthly Scrim Tracking</p>
-  <p>✔ Auto MVP System</p>
-  <p>✔ Performance Analytics Dashboard</p>
+<section id="games">
+
+  <div class="heading">
+    <small>COMPETITIVE GAMING</small>
+    <h2>OUR ESPORTS TITLES</h2>
+    <p>
+      Organising tournaments and building competitive
+      opportunities across multiple esports titles.
+    </p>
+  </div>
+
+  <div class="game-grid">
+
+    <div class="game glass">
+      <div class="symbol">🎮</div>
+      <h3>BGMI</h3>
+      <p>
+        Competitive Battlegrounds Mobile India tournaments
+        and our dedicated BGMI esports roster.
+      </p>
+    </div>
+
+    <div class="game glass">
+      <div class="symbol">🔥</div>
+      <h3>FREE FIRE</h3>
+      <p>
+        Creating competitive opportunities for
+        Free Fire players across the region.
+      </p>
+    </div>
+
+    <div class="game glass">
+      <div class="symbol">⚡</div>
+      <h3>VALORANT</h3>
+      <p>
+        Expanding the competitive ecosystem into
+        PC esports and tactical FPS tournaments.
+      </p>
+    </div>
+
+  </div>
+
 </section>
 
-<section class="info">
-  <h2>Contact Us</h2>
-  <p>Instagram: <a href="https://instagram.com/Void7_esports" target="_blank" style="color:#ff2b2b;">@Void7_esports</a></p>
+<!-- FEATURED TOURNAMENT -->
+
+<section id="tournaments">
+
+  <div class="heading">
+    <small>OUR FLAGSHIP ESPORTS EVENT</small>
+    <h2>FEATURED TOURNAMENT</h2>
+    <p>
+      Bringing competitive esports to Jammu and Kashmir.
+    </p>
+  </div>
+
+  <div class="jkms-feature">
+
+    <div class="jkms-content">
+
+      <div class="jkms-label">
+        PRESENTED BY VOID 7 ESPORTS
+      </div>
+
+      <h2>JKMS <span>2027</span></h2>
+
+      <div class="jkms-full-name">
+        JAMMU AND KASHMIR<br>
+        MASTER SERIES
+      </div>
+
+      <p class="jkms-description">
+        A competitive esports initiative dedicated to
+        growing the gaming ecosystem in Jammu and Kashmir.
+        Bringing together talented players, competitive
+        teams and the regional esports community.
+      </p>
+
+      <div class="jkms-meta">
+        <div>🏆 BGMI TOURNAMENT</div>
+        <div>📍 JAMMU & KASHMIR</div>
+        <div>⚡ 2027 SEASON</div>
+      </div>
+
+      <div class="jkms-actions">
+
+        <a href="https://instagram.com/Void7_esports"
+           target="_blank"
+           rel="noopener"
+           class="btn primary">
+          EXPLORE JKMS ↗
+        </a>
+
+        <a href="#contact" class="btn secondary glass">
+          PARTNER WITH US
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
 
-<footer>© 2026 VOID 7 Esports • BGMI Competitive Team • India</footer>
+<!-- BGMI ROSTER -->
 
-<button class="refresh-btn" onclick="location.reload()">🔄</button>
-<button class="refresh-btn2" onclick="location.reload()">🔄</button>
+<section id="roster">
 
-<script src="scrims-data.js"></script>
+  <div class="heading">
+    <small>OUR COMPETITIVE TEAM</small>
+    <h2>BGMI ROSTER</h2>
+    <p>
+      Meet the players representing VOID 7
+      on the competitive battleground.
+    </p>
+  </div>
+
+  <div class="roster glass">
+
+    <h3>TEAM VOID 7</h3>
+
+    <p>
+      Our dedicated BGMI competitive roster.
+      Representing our organisation in tournaments,
+      scrims and competitive events.
+    </p>
+
+    <a href="players.html" class="btn primary">
+      MEET OUR PLAYERS ↗
+    </a>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+  <div class="heading">
+    <small>LET'S WORK TOGETHER</small>
+    <h2>CONNECT WITH VOID 7</h2>
+    <p>
+      For sponsorships, partnerships, tournament enquiries
+      and collaborations.
+    </p>
+  </div>
+
+  <div class="contact-box glass">
+
+    <h3>BE PART OF OUR JOURNEY.</h3>
+
+    <p>
+      Let's work together to build the future
+      of esports in Jammu and Kashmir.
+    </p>
+
+    <div class="buttons">
+
+      <a href="mailto:support.void7esports@gmail.com"
+         class="btn primary">
+        BUSINESS ENQUIRY ↗
+      </a>
+
+      <a href="https://instagram.com/Void7_esports"
+         target="_blank"
+         rel="noopener"
+         class="btn secondary glass">
+        INSTAGRAM ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <strong>VOID 7 ESPORTS</strong>
+
+  <p>
+    AN ESPORTS ORGANISATION FROM JAMMU AND KASHMIR, INDIA.
+  </p>
+
+  <p>
+    © 2027 VOID 7 ESPORTS. ALL RIGHTS RESERVED.
+  </p>
+
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+  navLinks.classList.toggle("active");
+
+  menuBtn.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", function() {
+    navLinks.classList.remove("active");
+    menuBtn.textContent = "☰";
+  });
+});
+</script>
+
 </body>
 </html>
