@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,7 +6,7 @@
 
 <title>VOID 7 ESPORTS | Official Organisation</title>
 
-<meta name="description" content="VNC VOID 7 Esports is an esports organisation based in Jammu and Kashmir, India. Growing esports through tournaments, competitive teams and partnerships.">
+<meta name="description" content="VOID 7 Esports is an esports organisation based in Jammu and Kashmir, India. Growing esports through tournaments, competitive teams and partnerships.">
 <meta name="theme-color" content="#071525">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +30,7 @@
 
 html {
   scroll-behavior:smooth;
-  scroll-padding-top:100px;
+  scroll-padding-top:110px;
 }
 
 body {
@@ -47,6 +46,10 @@ body {
 a {
   color:inherit;
   text-decoration:none;
+}
+
+button {
+  font-family:inherit;
 }
 
 .glass {
@@ -82,7 +85,7 @@ nav {
 .brand {
   display:flex;
   align-items:center;
-  gap:11px;
+  gap:8px;
   font-size:21px;
   font-weight:900;
   letter-spacing:1px;
@@ -92,10 +95,6 @@ nav {
   width:48px;
   height:48px;
   object-fit:contain;
-}
-
-.brand .vnc {
-  color:white;
 }
 
 .brand .void {
@@ -111,17 +110,27 @@ nav {
   color:#c7dbea;
 }
 
+.nav-links a {
+  transition:.2s;
+}
+
 .nav-links a:hover {
   color:var(--blue);
 }
 
 .menu {
   display:none;
-  background:none;
+  width:42px;
+  height:42px;
+  background:rgba(56,189,248,.10);
   color:white;
-  border:none;
-  font-size:27px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  font-size:25px;
   cursor:pointer;
+  align-items:center;
+  justify-content:center;
+  line-height:1;
 }
 
 /* HERO */
@@ -202,22 +211,29 @@ nav {
   line-height:1.9;
 }
 
+/* BUTTONS */
+
 .buttons {
   display:flex;
   justify-content:center;
+  align-items:center;
   gap:13px;
   flex-wrap:wrap;
+  max-width:780px;
+  margin:auto;
 }
 
 .btn {
   display:inline-flex;
   justify-content:center;
   align-items:center;
-  padding:15px 23px;
-  border-radius:11px;
+  padding:16px 23px;
+  border-radius:13px;
   font-size:12px;
   font-weight:900;
   transition:.3s;
+  cursor:pointer;
+  text-align:center;
 }
 
 .btn:hover {
@@ -228,11 +244,31 @@ nav {
 .primary {
   background:linear-gradient(120deg,#7dd3fc,#38bdf8);
   color:#071525;
+  border:1px solid transparent;
 }
 
 .secondary {
-  border:1px solid var(--border);
-  color:white;
+  background:rgba(56,189,248,.13);
+  border:1px solid rgba(125,211,252,.35);
+  color:#eafaff;
+}
+
+.hero-button {
+  min-width:220px;
+  background:rgba(56,189,248,.15);
+  border:1px solid rgba(125,211,252,.4);
+  color:#eafaff;
+  box-shadow:0 8px 25px rgba(0,150,255,.10);
+}
+
+.hero-button:hover {
+  background:rgba(56,189,248,.3);
+  border-color:var(--blue);
+}
+
+.hero-button.primary {
+  background:linear-gradient(120deg,#7dd3fc,#38bdf8);
+  color:#071525;
 }
 
 /* SECTIONS */
@@ -424,7 +460,7 @@ section {
   border-color:var(--blue);
 }
 
-.mission-card .symbol {
+.symbol {
   font-size:32px;
   margin-bottom:18px;
 }
@@ -665,14 +701,25 @@ footer strong {
   color:white;
 }
 
-/* MOBILE */
+/* TABLET */
 
-@media(max-width:900px) {
+@media(max-width:1000px) {
   .nav-links {
-    gap:12px;
+    gap:11px;
     font-size:9px;
   }
+
+  .brand {
+    font-size:17px;
+  }
+
+  .brand img {
+    width:42px;
+    height:42px;
+  }
 }
+
+/* MOBILE MENU */
 
 @media(max-width:750px) {
 
@@ -690,13 +737,13 @@ footer strong {
   }
 
   .menu {
-    display:block;
+    display:flex;
   }
 
   .nav-links {
     display:none;
     position:absolute;
-    top:65px;
+    top:calc(100% + 10px);
     left:0;
     width:100%;
     padding:25px;
@@ -707,10 +754,17 @@ footer strong {
     align-items:flex-start;
     gap:23px;
     font-size:12px;
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
   }
 
   .nav-links.active {
     display:flex;
+  }
+
+  .nav-links a {
+    display:block;
+    width:100%;
+    padding:4px 0;
   }
 
   .hero {
@@ -724,6 +778,19 @@ footer strong {
 
   .hero h2 {
     letter-spacing:2px;
+  }
+
+  .buttons {
+    flex-direction:column;
+    width:100%;
+    max-width:360px;
+  }
+
+  .hero-button {
+    width:100%;
+    min-height:62px;
+    font-size:14px;
+    border-radius:16px;
   }
 
   .jkms-feature {
@@ -777,13 +844,16 @@ footer strong {
 
   <a href="#home" class="brand">
     <img src="void7-logo.png" alt="VOID 7 Logo">
-    <span class="vnc">VOID</span>
+    <span>VOID</span>
     <span class="void">7 ESPORTS</span>
   </a>
 
-  <button class="menu" id="menuBtn"
-    aria-label="Toggle navigation"
-    aria-expanded="false">
+  <button class="menu"
+    id="menuBtn"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="navLinks">
     ☰
   </button>
 
@@ -825,13 +895,23 @@ footer strong {
     </p>
 
     <div class="buttons">
-      <a href="#about" class="btn primary">
+
+      <a href="#about" class="btn hero-button primary">
         DISCOVER VOID 7 ESPORTS ↗
       </a>
 
-      <a href="#tournaments" class="btn secondary glass">
+      <a href="#tournaments" class="btn hero-button">
         FEATURED TOURNAMENT
       </a>
+
+      <a href="sponsors.html" class="btn hero-button">
+        SPONSORS
+      </a>
+
+      <a href="partners.html" class="btn hero-button">
+        PARTNERS
+      </a>
+
     </div>
 
   </div>
@@ -889,7 +969,7 @@ footer strong {
         </a>
 
         <a href="sponsors.html"
-           class="btn secondary glass">
+           class="btn secondary">
           SPONSOR JKMS
         </a>
 
@@ -1096,48 +1176,4 @@ footer strong {
     <small>GROW WITH VOID 7</small>
     <h2>SPONSORS & PARTNERS</h2>
     <p>
-      Building meaningful relationships with brands,
-      organisations and esports communities to grow
-      the esports ecosystem in Jammu and Kashmir.
-    </p>
-  </div>
-
-<div class="collaboration-card glass">
-
-      <div class="symbol">🤝</div>
-
-      <h3>Become a Sponser & Partner</h3>
-
-      <p>
-        Collaborate with VOID 7 Esports through media,
-        streaming, esports events and community initiatives.
-      </p>
-
-      <a href="partners.html" class="btn primary">
-        EXPLORE SPONSERSHIPS & PARTNERSHIPS ↗
-      </a>
-
-    </div>
-
-    <div class="collaboration-card glass">
-
-      <div class="symbol">🌐</div>
-
-      <h3>Business Enquiries</h3>
-
-      <p>
-        Have a collaboration idea? Let's discuss
-        opportunities to grow together.
-      </p>
-
-      <a href="mailto:support.void7esports@gmail.com?subject=VOID%207%20Business%20Enquiry"
-         class="btn secondary">
-        CONTACT OUR TEAM ↗
-      </a>
-
-    </div>
-
-  </div>
-
-  <p class="collaboration-note">
-    Interested in supporting JKMS 2027
+      Building meaningful relationships with brand
