@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Partners | VOID 7 Esports</title>
+<meta name="description" content="Explore official collaborations and partnership opportunities with VOID 7 Esports.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --blue: #55c7ff;
+    --muted: #a9c7da;
+    --border: rgba(174,224,255,.22);
+    --glass: rgba(255,255,255,.08);
+    --white: #f5fbff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--white);
+    background:
+    radial-gradient(circle at 15% 5%,#164c75,transparent 35%),
+    radial-gradient(circle at 90% 25%,#123b62,transparent 30%),
+    linear-gradient(145deg,#04101f,#092541,#06182b);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background: rgba(4,16,31,.8);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    min-height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 12px 0;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--blue);
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 0 65px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 9px 17px;
+    border-radius: 30px;
+    color: var(--blue);
+    background: rgba(85,199,255,.09);
+    border: 1px solid var(--border);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: clamp(40px,7vw,72px);
+    margin: 25px 0 18px;
+    letter-spacing: -2px;
+}
+
+h1 span {
+    color: var(--blue);
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 720px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.primary {
+    background: linear-gradient(120deg,#75d6ff,#2a9ddd);
+    color: #041827;
+}
+
+.secondary {
+    background: var(--glass);
+    border: 1px solid var(--border);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 45px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.card {
+    padding: 26px;
+    border-radius: 20px;
+    background: var(--glass);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(15px);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.icon {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.feature {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 20px;
+}
+
+.highlight {
+    background: linear-gradient(135deg,
+    rgba(85,199,255,.18),
+    rgba(255,255,255,.05));
+}
+
+.highlight h2 {
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.highlight h2 span {
+    color: var(--blue);
+}
+
+.logo-placeholder {
+    min-height: 140px;
+    border: 1px dashed var(--border);
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: var(--muted);
+    margin-top: 20px;
+    padding: 15px;
+}
+
+.cta {
+    text-align: center;
+    padding: 40px 25px;
+    border-radius: 24px;
+    border: 1px solid var(--border);
+    background: linear-gradient(130deg,
+    rgba(85,199,255,.18),
+    rgba(255,255,255,.05));
+}
+
+.cta h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: var(--muted);
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+footer {
+    margin-top: 60px;
+    padding: 25px 0;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+@media(max-width:750px) {
+    .grid,
+    .feature {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .hero {
+        padding: 65px 0 45px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+
+<a href="index.html" class="logo">
+VOID <span>7</span> ESPORTS
+</a>
+
+<div class="nav-links">
+<a href="index.html">HOME</a>
+<a href="sponsors.html">SPONSORS</a>
+<a href="partners.html" class="active">PARTNERS</a>
+<a href="index.html#contact">CONTACT</a>
+</div>
+
+</nav>
+</div>
+</header>
+
+<main>
+
+<div class="container">
+
+<div class="hero">
+
+<div class="tag">OUR COLLABORATIONS</div>
+
+<h1>
+STRONGER <span>TOGETHER.</span>
+</h1>
+
+<p>
+At VOID 7 Esports, we believe in the power of
+collaboration. We work with esports organisations,
+streamers, media platforms and communities to
+grow esports in Jammu and Kashmir and beyond.
+</p>
+
+<div class="buttons">
+
+<a class="btn primary"
+href="mailto:support.void7esports@gmail.com?subject=VOID%207%20Partnership%20Enquiry">
+BECOME A PARTNER ↗
+</a>
+
+<a class="btn secondary" href="sponsors.html">
+OUR SPONSORS
+</a>
+
+</div>
+</div>
+
+<section>
+
+<div class="section-title">
+<h2>PARTNERSHIP CATEGORIES</h2>
+<p>Building connections across the esports ecosystem.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">▶</div>
+<h3>Streaming Partners</h3>
+<p>
+Livestream production, tournament broadcasting,
+match coverage and esports content.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">◎</div>
+<h3>Esports Organisations</h3>
+<p>
+Collaborations with esports organisations for
+tournaments, competitions and player development.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">✦</div>
+<h3>Media & Creators</h3>
+<p>
+Content creation, social media campaigns,
+interviews and community engagement.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="feature">
+
+<div class="card highlight">
+
+<div class="tag">JKMS 2027</div>
+
+<h2>
+OFFICIAL STREAMING PARTNER
+</h2>
+
+<p>
+<strong style="color:#55c7ff">TAKO FPS</strong>
+</p>
+
+<p style="margin-top:12px">
+TAKO FPS is the official streaming partner
+of Jammu & Kashmir Master Series 2027.
+Together, we aim to bring tournament action
+and competitive gaming to the community.
+</p>
+
+<div class="buttons" style="justify-content:flex-start">
+
+<a class="btn primary"
+href="https://www.youtube.com/@Void7esports"
+target="_blank" rel="noopener">
+VISIT YOUTUBE ↗
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>OUR PARTNERS</h3>
+
+<p>
+Our confirmed collaboration partners
+will be showcased here.
+</p>
+
+<div class="logo-placeholder">
+<div>
+<strong>PARTNER LOGO</strong>
+<br><br>
+<small>Official Partner Showcase</small>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="section-title">
+<h2>WHO CAN PARTNER WITH US?</h2>
+<p>We welcome organisations and individuals who share our vision.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Gaming Cafes</h3>
+<p>
+LAN tournaments, local events and gaming community
+collaborations.
+</p>
+</div>
+
+<div class="card">
+<h3>Content Creators</h3>
+<p>
+Video production, tournament promotion and
+community content.
+</p>
+</div>
+
+<div class="card">
+<h3>Esports Communities</h3>
+<p>
+Joint events, competitive opportunities and
+regional esports development.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="cta">
+
+<h2>LET'S COLLABORATE.</h2>
+
+<p>
+Have an idea or want to work with VOID 7 Esports?
+We are open to meaningful partnerships
+that help both sides grow.
+</p>
+
+<div class="buttons">
+
+<a class="btn primary"
+href="mailto:support.void7esports@gmail.com?subject=VOID%207%20Partnership%20Enquiry">
+CONTACT PARTNERSHIP TEAM ↗
+</a>
+
+</div>
+
+<p style="margin-top:20px;font-size:13px">
+support.void7esports@gmail.com
+</p>
+
+</div>
+
+</section>
+
+</div>
+</main>
+
+<footer>
+<div class="container footer-content">
+<span>© 2026 VOID 7 ESPORTS</span>
+<span>Jammu & Kashmir, India</span>
+</div>
+</footer>
+
+</body>
+</html>
