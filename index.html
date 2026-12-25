@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +7,7 @@
 
 <title>VOID 7 ESPORTS | Official Organisation</title>
 
-<meta name="description" content="VNC VOID 7 Esports is an esports organisation based in Jammu and Kashmir, India.">
+<meta name="description" content="VNC VOID 7 Esports is an esports organisation based in Jammu and Kashmir, India. Growing esports through tournaments, competitive teams and partnerships.">
 <meta name="theme-color" content="#071525">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -103,9 +104,9 @@ nav {
 
 .nav-links {
   display:flex;
-  gap:23px;
+  gap:19px;
   align-items:center;
-  font-size:11px;
+  font-size:10px;
   font-weight:800;
   color:#c7dbea;
 }
@@ -266,7 +267,7 @@ section {
   margin:14px auto 0;
 }
 
-/* JKMS TOURNAMENT */
+/* JKMS */
 
 .jkms-feature {
   position:relative;
@@ -439,7 +440,7 @@ section {
   line-height:1.9;
 }
 
-/* GAMES WITH REAL LOGOS */
+/* GAMES */
 
 .game-grid {
   display:grid;
@@ -538,6 +539,57 @@ section {
   margin-top:25px;
 }
 
+/* SPONSORS AND PARTNERS */
+
+.collaboration-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.collaboration-card {
+  padding:32px 24px;
+  border-radius:20px;
+  transition:.3s;
+}
+
+.collaboration-card:hover {
+  transform:translateY(-7px);
+  border-color:var(--blue);
+  box-shadow:0 12px 35px rgba(56,189,248,.12);
+}
+
+.collaboration-card .symbol {
+  font-size:35px;
+  margin-bottom:20px;
+}
+
+.collaboration-card h3 {
+  font-size:19px;
+  margin-bottom:13px;
+}
+
+.collaboration-card p {
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.9;
+  margin-bottom:22px;
+}
+
+.collaboration-card .btn {
+  width:100%;
+  font-size:10px;
+  padding:14px 10px;
+}
+
+.collaboration-note {
+  color:var(--muted);
+  font-size:11px;
+  text-align:center;
+  margin-top:25px;
+  line-height:1.8;
+}
+
 /* CONTACT */
 
 .contact-box {
@@ -596,7 +648,31 @@ footer strong {
   letter-spacing:2px;
 }
 
+.footer-links {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin:15px 0;
+}
+
+.footer-links a {
+  color:var(--light);
+  font-weight:700;
+}
+
+.footer-links a:hover {
+  color:white;
+}
+
 /* MOBILE */
+
+@media(max-width:900px) {
+  .nav-links {
+    gap:12px;
+    font-size:9px;
+  }
+}
 
 @media(max-width:750px) {
 
@@ -630,6 +706,7 @@ footer strong {
     flex-direction:column;
     align-items:flex-start;
     gap:23px;
+    font-size:12px;
   }
 
   .nav-links.active {
@@ -658,7 +735,8 @@ footer strong {
   }
 
   .mission-grid,
-  .game-grid {
+  .game-grid,
+  .collaboration-grid {
     grid-template-columns:1fr;
   }
 
@@ -715,6 +793,8 @@ footer strong {
     <a href="#games">GAMES</a>
     <a href="#tournaments">TOURNAMENTS</a>
     <a href="#roster">OUR ROSTER</a>
+    <a href="sponsors.html">SPONSORS</a>
+    <a href="partners.html">PARTNERS</a>
     <a href="#contact">CONTACT</a>
   </div>
 
@@ -808,9 +888,9 @@ footer strong {
           FOLLOW JKMS UPDATES ↗
         </a>
 
-        <a href="#contact"
+        <a href="sponsors.html"
            class="btn secondary glass">
-          PARTNER WITH US
+          SPONSOR JKMS
         </a>
 
       </div>
@@ -1008,112 +1088,75 @@ footer strong {
 
 </section>
 
-<!-- CONTACT -->
+<!-- SPONSORS & PARTNERS -->
 
-<section id="contact" class="container">
+<section id="collaborations" class="container">
 
   <div class="heading">
-    <small>LET'S WORK TOGETHER</small>
-    <h2>CONNECT WITH VOID 7</h2>
+    <small>GROW WITH VOID 7</small>
+    <h2>SPONSORS & PARTNERS</h2>
     <p>
-      For sponsorships, partnerships, tournament enquiries
-      and collaborations.
+      Building meaningful relationships with brands,
+      organisations and esports communities to grow
+      the esports ecosystem in Jammu and Kashmir.
     </p>
   </div>
 
-  <div class="contact-box glass">
+  <div class="collaboration-grid">
 
-    <h3>BE PART OF OUR JOURNEY.</h3>
+    <div class="collaboration-card glass">
 
-    <p>
-      Let's work together to build the future
-      of esports in Jammu and Kashmir.
-    </p>
+      <div class="symbol">🏆</div>
 
-    <div class="buttons">
+      <h3>Become a Sponsor</h3>
 
-      <a href="mailto:support.void7esports@gmail.com"
-         class="btn primary">
-        BUSINESS ENQUIRY ↗
-      </a>
+      <p>
+        Support our tournaments, players and esports
+        initiatives while creating visibility for your brand.
+      </p>
 
-      
-    </div>
-
-    <div class="social-links">
-
-      <a href="https://instagram.com/Void7_esports"
-         target="_blank"
-         rel="noopener noreferrer">
-        INSTAGRAM
-      </a>
-
-      <a href="https://youtube.com/@void7-esports?si=ozg-VuWVEq0ZNb33"
-         target="_blank"
-         rel="noopener noreferrer">
-        YOUTUBE
-      </a>
-
-      <a href="mailto:support.void7esports@gmail.com">
-        EMAIL
+      <a href="sponsors.html" class="btn primary">
+        EXPLORE SPONSORSHIPS ↗
       </a>
 
     </div>
 
+    <div class="collaboration-card glass">
+
+      <div class="symbol">🤝</div>
+
+      <h3>Become a Partner</h3>
+
+      <p>
+        Collaborate with VOID 7 Esports through media,
+        streaming, esports events and community initiatives.
+      </p>
+
+      <a href="partners.html" class="btn primary">
+        EXPLORE PARTNERSHIPS ↗
+      </a>
+
+    </div>
+
+    <div class="collaboration-card glass">
+
+      <div class="symbol">🌐</div>
+
+      <h3>Business Enquiries</h3>
+
+      <p>
+        Have a collaboration idea? Let's discuss
+        opportunities to grow together.
+      </p>
+
+      <a href="mailto:support.void7esports@gmail.com?subject=VOID%207%20Business%20Enquiry"
+         class="btn secondary">
+        CONTACT OUR TEAM ↗
+      </a>
+
+    </div>
+
   </div>
 
-</section>
-
-<!-- FOOTER -->
-
-<footer>
-
-  <strong>VOID 7 ESPORTS</strong>
-
-  <p>
-    AN ESPORTS ORGANISATION FROM JAMMU AND KASHMIR, INDIA.
-  </p>
-
-  <p>BEYOND THE GAME. BEYOND LIMITS.</p>
-
-  <p>
-    © 2026 VNC VOID 7 ESPORTS. ALL RIGHTS RESERVED.
-  </p>
-
-</footer>
-
-<!-- JAVASCRIPT -->
-
-<script>
-
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
-
-menuBtn.addEventListener("click", function() {
-
-  const isOpen = navLinks.classList.toggle("active");
-
-  menuBtn.textContent = isOpen ? "✕" : "☰";
-
-  menuBtn.setAttribute("aria-expanded", isOpen);
-
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-
-  link.addEventListener("click", function() {
-
-    navLinks.classList.remove("active");
-
-    menuBtn.textContent = "☰";
-
-    menuBtn.setAttribute("aria-expanded", "false");
-
-  });
-
-});
-
-</script>
-
-</body>
-</html>
+  <p class="collaboration-note">
+    Interested in supporting JKMS 2027
